@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "main.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "main.py"
+    }
+  ],
+  "env": {
+    "FIREBASE_SERVICE_ACCOUNT_KEY": "@firebase_service_account_key",
+    "FIREBASE_DATABASE_URL": "@firebase_database_url",
+    "TWILIO_ACCOUNT_SID": "@twilio_account_sid",
+    "TWILIO_AUTH_TOKEN": "@twilio_auth_token",
+    "TWILIO_PHONE_NUMBER": "@twilio_phone_number",
+    "ELEVENLABS_API_KEY": "@elevenlabs_api_key",
+    "GOOGLE_CLOUD_PROJECT_ID": "@google_cloud_project_id",
+    "GOOGLE_CLOUD_PRIVATE_KEY": "@google_cloud_private_key",
+    "GOOGLE_CLOUD_CLIENT_EMAIL": "@google_cloud_client_email",
+    "DIALOGFLOW_PROJECT_ID": "@dialogflow_project_id",
+    "APP_SECRET_KEY": "@app_secret_key",
+    "ENVIRONMENT": "production",
+    "ALLOWED_ORIGINS": "@allowed_origins"
+  }
+}
